@@ -1,0 +1,8 @@
+transaction_id,date,amount,reference,narration
+L001,2026-10-01,50000.0,INV1001,Receipt ABC against invoice 1001
+L002,2026-10-04,-12000.0,PAY2001,Payment to ACME supplier
+L003,2026-10-06,25000.0,INV1002,XYZ invoice 1002 receipt
+L004,2026-10-08,-8000.0,PAY2002,Office rent for October
+L005,2026-10-09,18000.0,INV1003,Northstar receipt invoice 1003
+L006,2026-10-10,7500.0,INV1004,Delta customer invoice receipt
+L007,2026-10-10,-3200.0,PAY2003,Office equipment vendor payment
